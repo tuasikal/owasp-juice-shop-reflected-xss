@@ -1,4 +1,4 @@
-# owasp-juice-shop-reflected-xss
+# owasp-juice-shop-reflected-Cross-Site-Scripting (XSS)
 Reflected Cross-Site Scripting testing documentation on OWASP Juice Shop track-result parameter using Burp Suite Professional and browser validation
 
 Deskripsi:
